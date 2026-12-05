@@ -1,0 +1,14 @@
+{
+  "name": "nxoff",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:mobile": "pnpm --filter @nxoff/mobile start",
+    "android": "pnpm --filter @nxoff/mobile android",
+    "typecheck": "pnpm --filter @nxoff/mobile exec tsc --noEmit"
+  }
+}
