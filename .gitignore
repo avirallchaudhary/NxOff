@@ -3,10 +3,13 @@ node_modules/
 
 .expo/
 dist/
+.test-dist/
 web-build/
 
 build/
 build app/
+.cxx/
+.gradle/
 *.apk
 *.aab
 android/.gradle/
